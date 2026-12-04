@@ -1,11 +1,11 @@
-// One Line Only: The Late-for-Work Excuse — written by a tiny program for the make.fun contest.
-// The program writes the entry to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
+// One Line Only: The Late-for-Work Excuse — the single funniest excuse for being late to work.
+// The program writes the line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
 import { writeFileSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 function entry(): string {
-  return "My alarm clock filed for early retirement at 6 a.m. and left a Post-it saying 'good luck, you're on your own now.'";
+  return "My alarm clock handed in its resignation at 6 a.m. and left a Post-it saying 'good luck, you're on your own now.'";
 }
 
 function main(): void {
